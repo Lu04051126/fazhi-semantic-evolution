@@ -14,15 +14,6 @@ The study investigates the diachronic semantic evolution of *fazhi* (法治) in 
 - `results/`: Selected analytical outputs and visualization materials.
 - `data/`: Documentation of the corpus and data sources. Original corpus files are not included unless redistribution is permitted.
 
-## Requirements
-
-- Python 3.x
-- [List the required Python packages and versions]
-
-Install the dependencies using:
-
-```bash
-pip install -r requirements.txt
 ```
 
 ## Reproducibility
@@ -37,5 +28,5 @@ The People's Daily corpus used in this study was obtained from Papersnake (2023)
 
 ## Contact
 
-For questions about the code or research, please contact the corresponding author.# fazhi-semantic-evolution
+For questions about the code or research, please contact the corresponding author (qiaolu1126@163.com).# fazhi-semantic-evolution
 Code for the computational analysis of the semantic evolution of fazhi (1949–2025)
